@@ -1,0 +1,5 @@
+message_id,text,priority,media_path,caption,intended_class
+1,"Hello! This is an automated message sent using Selenium.",2,,
+2,"Limited time sale for premium users!",3,,
+3,"Monthly report available. Please review.",1,,
+4,"Happy Birthday from our team! 🎉",2,,,
